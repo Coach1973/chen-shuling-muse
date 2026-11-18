@@ -1,0 +1,128 @@
+{
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "images/IMG-001.webp",
+      "section": "開場主視覺",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Wide warm watercolor and woodblock-print style illustration of Taiwan's oldest Tiantan Temple in Tainan at golden morning light, vermilion red walls and pillars, golden tiled roofs with swallow-tail curves, deep dark green trees, incense smoke drifting softly, stone steps leading up to the main hall, a few small visitors in the distance, warm and solemn atmosphere, no text, no letters, no numbers, no watermark.",
+      "caption": "台灣首廟天壇全景插畫：朱紅牆柱、金色燕尾屋頂、石階與香煙",
+      "alt": "台灣首廟天壇全景插畫：朱紅牆柱、金色燕尾屋頂、石階與香煙",
+      "size_px": "1000x562",
+      "size_kb": 114
+    },
+    {
+      "id": "IMG-002",
+      "file": "images/IMG-002.webp",
+      "section": "專長區・一字匾亮點卡",
+      "type": "概念",
+      "ratio": "3:2",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style close-up illustration of a large golden Chinese character plaque hanging inside a historic Taiwanese temple, a single bold golden brushstroke character on a dark wooden plaque, surrounded by small flowing calligraphy in a circular pattern, vermilion red pillars and golden ornaments on the sides, soft incense light, deep dark green shadows, no text, no letters, no numbers, no watermark.",
+      "caption": "一字匾特寫插畫：金色大筆畫牌匾、圓形紋飾、朱紅柱",
+      "alt": "一字匾特寫插畫：金色大筆畫牌匾，周圍有圓形紋飾，朱紅柱與金飾在旁",
+      "size_px": "1000x667",
+      "size_kb": 91,
+      "prompt_en": "Warm watercolor woodblock illustration of the interior of a historic Taiwanese temple in Tainan, a dark wooden plaque hanging in the center with one single straight horizontal gold brush stroke on it, nothing else written on the plaque, red pillars with gold cloud carvings on both sides, incense smoke, soft warm light, no text, no letters, no numbers, no watermark."
+    },
+    {
+      "id": "IMG-003",
+      "file": "images/IMG-003.webp",
+      "section": "公益足跡・以米代金",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style illustration of white rice bags and small golden rice sacks neatly stacked on a wooden table inside a Taiwanese temple, a brass bowl of rice, paper lanterns and vermilion red ribbons nearby, soft warm light, volunteers' hands gently placing a bag of rice, no faces in close-up, no text, no letters, no numbers, no watermark.",
+      "caption": "平安米插畫：白米袋與金色米袋堆在木桌上，銅碗盛米",
+      "alt": "平安米插畫：白米袋與金色米袋整齊堆在木桌上，銅碗盛米，燈籠在旁",
+      "size_px": "1000x562",
+      "size_kb": 106
+    },
+    {
+      "id": "IMG-004",
+      "file": "images/IMG-004.webp",
+      "section": "公益足跡・歲末送暖",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style illustration of a year-end charity gift ceremony inside a Taiwanese temple courtyard in winter, elderly volunteers in warm coats handing red envelopes and gift bags to smiling elderly residents, vermilion red lanterns and golden decorations overhead, long tables with neatly arranged gift parcels, warm and caring atmosphere, no text, no letters, no numbers, no watermark.",
+      "caption": "歲末送暖現場插畫：志工在廟埕發送紅包與禮袋給長者",
+      "alt": "歲末送暖現場插畫：志工在廟埕發送紅包與禮袋給長者，紅燈籠高掛",
+      "size_px": "1000x562",
+      "size_kb": 137
+    },
+    {
+      "id": "IMG-005",
+      "file": "images/IMG-005.webp",
+      "section": "公益足跡・養護中心",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style wide 16:9 illustration of a kind middle-aged woman volunteer in a modest dark suit gently holding the hand of a smiling elderly woman in a bright care-home garden, green plants and warm sunlight, a wheelchair fully visible nearby, other elderly residents chatting softly in the background, tender and dignified atmosphere, no text, no letters, no numbers, no watermark.",
+      "caption": "養護中心關懷插畫：志工在花園握著輪椅長者的手（重出 1 次，第一次比例為 3:2）",
+      "alt": "養護中心關懷插畫：志工在花園裡握著輪椅長者的手，長者微笑",
+      "size_px": "1000x562",
+      "size_kb": 110
+    },
+    {
+      "id": "IMG-006",
+      "file": "images/IMG-006.webp",
+      "section": "公益足跡・獎助學金",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style illustration of Taiwanese school students in uniforms happily receiving scholarship certificates on a temple hall stage, a teacher handing a certificate to a young student, vermilion red pillars and golden ornaments in the background, parents applauding, hopeful and bright atmosphere, no text, no letters, no numbers, no watermark.",
+      "caption": "獎助學金插畫：學子在廟堂舞台領取證書，家長鼓掌",
+      "alt": "獎助學金插畫：學子在廟堂舞台上領取獎助學金證書，家長鼓掌",
+      "size_px": "1000x562",
+      "size_kb": 136
+    },
+    {
+      "id": "IMG-007",
+      "file": "images/IMG-007.webp",
+      "section": "專長區・雙語籤詩",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style illustration of foreign visitors inside a historic Taiwanese temple drawing fortune sticks from a bamboo container, a friendly guide explaining with gestures, bamboo fortune sticks, vermilion red pillars and golden lanterns, warm light, no text, no letters, no numbers, no watermark.",
+      "caption": "雙語籤詩插畫：外國遊客在天壇抽籤，解說員說明（原圖 3:2，本地裁切為 16:9）",
+      "alt": "雙語籤詩插畫：外國遊客在天壇抽籤，解說員在一旁說明，籤紙空白",
+      "size_px": "1000x562",
+      "size_kb": 121
+    },
+    {
+      "id": "IMG-008",
+      "file": "images/IMG-008.webp",
+      "section": "學經歷・廟務行政桌景",
+      "type": "概念",
+      "ratio": "16:9",
+      "ref": "無",
+      "prompt": "Warm watercolor and woodblock-print style illustration of a tidy temple administration desk, old account ledgers, a red seal stamp, a brass incense burner with thin smoke, a small vase with flowers, warm lamp light on dark wood, vermilion red and gold accents, quiet and orderly atmosphere, no people, no text, no letters, no numbers, no watermark.",
+      "caption": "廟務行政桌景插畫：帳冊、紅印章、銅香爐與花瓶",
+      "alt": "廟務行政桌景插畫：帳冊、紅印章、銅香爐與花瓶，燈光溫暖",
+      "size_px": "1000x562",
+      "size_kb": 65
+    },
+    {
+      "id": "IMG-009",
+      "file": "images/IMG-009.webp",
+      "section": "開場主視覺・本人照片",
+      "type": "真實照片",
+      "ratio": "4:5",
+      "ref": "教練提供（2026-11-19，辦公室留影 1280×1280）",
+      "prompt": "真實照片，非生成：陳淑鈴本人在辦公室的留影，戴眼鏡、短髮，背後是書架與行事白板；原圖 1280×1280，中央裁成 4:5、長邊 1000px、WebP 品質 72。",
+      "caption": "陳淑鈴本人照片（教練提供）：辦公室留影，臉部與頭頂完整",
+      "alt": "陳淑鈴本人照片：在辦公室裡，戴眼鏡、短髮，背後是書架與行事白板",
+      "size_px": "800x1000",
+      "size_kb": 58
+    }
+  ],
+  "generation": {
+    "total": 9,
+    "regenerated": 2,
+    "note": "10 張生成（含 IMG-002 重出 1 張修正一字匾字形、IMG-005 重出 1 張修正比例），最終 9 張。原始檔為 2048px；已統一壓縮為長邊 1000px、WebP 品質 72，全部低於 200KB。"
+  },
+  "note": "9 張圖中 8 張為 AI 生成插畫、1 張（IMG-009）為陳淑鈴本人真實照片（教練提供）；圖中生成插畫無文字、數字、浮水印、商標。"
+}
